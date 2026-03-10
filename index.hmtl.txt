@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My French Trip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>My French Trip</h1>
+<p>Travel Tips & Guides for France</p>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#blog">Blog</a>
+<a href="#travelinfo">Travel Info</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home">
+<h2>Welcome to My French Trip</h2>
+<p>Discover the best cities, landmarks and travel tips in France.</p>
+</section>
+
+<section id="shop">
+<h2>Shop</h2>
+
+<div class="product">
+<h3>Paris Travel Guide (PDF)</h3>
+<p>Complete guide with tips, maps and hidden places.</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>My French Trip T-Shirt</h3>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>Travel Mug</h3>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>Personalised Pen</h3>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>Travel Bag</h3>
+<button>Buy</button>
+</div>
+
+</section>
+
+<section id="blog">
+<h2>Travel Blog</h2>
+
+<article>
+<h3>Top 10 Things to Do in Paris</h3>
+<p>Discover the Eiffel Tower, Louvre Museum and hidden streets.</p>
+</article>
+
+<article>
+<h3>Best Places in Lyon</h3>
+<p>Food, culture and historic streets.</p>
+</article>
+
+</section>
+
+<section id="travelinfo">
+
+<h2>Travel Information</h2>
+
+<h3>For EU Travelers</h3>
+<p>No visa required. Travel with ID or passport.</p>
+
+<h3>For Non-EU Travelers</h3>
+<p>You may need a visa depending on your country.</p>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: myfrenchtrip@email.com</p>
+</section>
+
+<footer>
+<p>© 2026 My French Trip</p>
+</footer>
+
+</body>
+</html>
